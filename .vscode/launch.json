@@ -11,15 +11,15 @@
                 "-p",
                 "--ct",
                 "--td",
-                "./triggerdata.txt",
+                "triggerdata.txt",
                 "--si",
                 "--cod",
                 "--chunkify",
                 "war2text",
                 "--chunk-size",
                 "5,5,0,0",
-                "./build.w3x",
-                "./map",
+                "build.w3x",
+                "map",
                 "--gtp",
                 "profile.json"
             ]
@@ -33,13 +33,13 @@
             "args": [
                 "--ct",
                 "--td",
-                "./triggerdata.txt",
+                "triggerdata.txt",
                 "--si",
                 "--cod",
                 "--chunkify",
                 "text2war",
-                "./map",
-                "./build.w3x",
+                "map",
+                "build.w3x",
                 "latest"
             ]
         },

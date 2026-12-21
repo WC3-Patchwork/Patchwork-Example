@@ -3,10 +3,9 @@
   "gameVersion": {
     "major": 3,
     "minor": 0,
-    "patch": 0,
-    "build": 24268
+    "patch": 1,
+    "build": 24371
   },
-  "editorVersion": 7000,
   "scriptLanguage": "LUA",
   "assetMode": {
     "SD": true,
@@ -26,7 +25,7 @@
     "flags": {
       "hideMinimapInPreview": false,
       "modifyAllyPriorities": false,
-      "isMeleeMap": false,
+      "isMeleeMap": true,
       "nonDefaultTilesetMapSizeLargeNeverBeenReducedToMedium": false,
       "maskedPartiallyVisible": true,
       "fixedPlayerSetting": false,
